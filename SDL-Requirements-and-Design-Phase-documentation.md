@@ -111,89 +111,42 @@ A rendszer több komponensből áll, amiket a 6. ábra szemléltet. A rendszer �
 ## 3.2 A rendszer viselkedése
 A rendszer viselkedésének tervezéséhez minden use-case-et egy szekvencia diagrammal mutatunk be.
 ### 3.2.1 Felhasználói use-case-ek szekvencia diagramjai:
+
 Regisztráció
+
 ![7. ábra](https://i.ibb.co/YdBM8PB/hetedik-abra.png)
 
-
-
-
-
-
-
 Bejelentkezés
+
 ![8. ábra](https://i.ibb.co/pR8Bc6n/nyolcadik-abra.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 CAFF fájl letöltése
+
 ![9. ábra](https://i.ibb.co/cDhxWGx/kilencedik-abra.png)
 
 CAFF fájl feltöltése
+
 ![10. ábra](https://i.ibb.co/RTWFTfZ/tizedik-abra.png)
 
-
 CAFF fájlok keresése
+
 ![11. ábra](https://i.ibb.co/dJsCNQZ/tizenegyedik-abra.png)
 
-
 CAFF fájlokhoz megjegyzés írása
+
 ![12. ábra](https://i.ibb.co/zsnm1Gj/tizenkettedik-abra.png)
 
 
-
-
-
-
-
 ### 3.2.2 Admin use-case-ek szekvencia diagramjai:
+
 Bejelentkezés
+
 ![13. ábra](https://i.ibb.co/gJS91Lz/tizenharmadik-abra.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Adatok módosítása
+
 ![14. ábra](https://i.ibb.co/fFcsZrg/tizennegyedik-abra.png)
 
-
-
-
-
-
-
-
-
-
-
 Adatok törlése
+
 ![15. ábra](https://i.ibb.co/hZgGMY0/tizenotodik-abra.png)
