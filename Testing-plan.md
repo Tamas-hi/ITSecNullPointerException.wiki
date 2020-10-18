@@ -16,7 +16,7 @@ A SonarQube egy nyílt forráskódú szoftver forráskód-minőség ellenőrzés
 A JUnit egy unittest-keretrendszer (egységteszt-keretrendszer) Java programozási nyelvhez. Egységtesztek karbantartására, csoportos futtatására szolgál ez a keretrendszer. A JUnit-teszteket gyakran a build folyamat részeként szokták beépíteni. A release akkor hibátlan, ha az összes teszt hibátlanul lefut.
 
 ## 2.2 Frontend
-Frontend esetében nem volt sok korábbi tapasztalatunk tesztelést illetően, így itt egy kisebb kutatómunkával indítottunk. Végül úgy döntöttünk, hogy a Karma nevű szoftvert fogjuk használni. A Karma, mint függőség kerül hozzárendelésre a szoftverünkhöz. Segítségével JavaScipt kódot tudunk végrehajtani több valódi böngészőben is, így a tesztelésben tud segítséget nyújtani.
+Frontend esetében nem volt sok korábbi tapasztalatunk tesztelést illetően, így itt egy kisebb kutatómunkával indítottunk. Végül úgy döntöttünk, hogy a Karma nevű npm csomagot fogjuk használni. A Karma, mint függőség kerül hozzárendelésre az alkalmazásunkhoz. Segítségével JavaScipt kódot tudunk végrehajtani több valódi böngészőben is, így a tesztelésben tud segítséget nyújtani.
 
 ## 2.3 CAFF Parser natív komponens
 A natív komponenst C++ nyelven fogjuk implementálni. Az órán tanultak szerint fuzzolnánk az afl szoftver segítségével, illetve megkeresnénk a memóriakezeléssel kapcsolatos hibákat. Utóbbit a valgrind szoftverrel oldanánk meg.
