@@ -93,6 +93,7 @@ A rendszer struktúráját komponens diagramon, viselkedését pedig szekvencia 
 ## 3.1 A rendszer struktúrája
 
 ![6. ábra](https://i.ibb.co/Svw7R0L/hatodik-abra.png)
+
 6. ábra: A webáruház komponens diagramja
 
 A rendszer több komponensből áll, amiket a 6. ábra szemléltet. A rendszer összesen 10 interfészt nyújt a felhasználók számára:
