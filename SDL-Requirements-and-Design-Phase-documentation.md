@@ -6,10 +6,10 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 ## 2.1 Funkcionális követelmények
 Mivel a rendszernek kétféle felhasználója (felhasználók, adminisztrátorok) is lesz, sokféle felhasználási szcenárióra kell felkészíteni. A legfontosabb felhasználási szcenáriókat az 1. ábra foglalja össze.
 
-felhasználóknak kell tudni regisztrálni és belépni
-felhasználóknak kell tudni CAFF fájlt feltölteni, letölteni, keresni
-felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni
-a rendszerben legyen adminisztrátor felhasználó, aki tud adatokat módosítani, törölni
+* felhasználóknak kell tudni regisztrálni és belépni
+* felhasználóknak kell tudni CAFF fájlt feltölteni, letölteni, keresni
+* felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni
+* a rendszerben legyen adminisztrátor felhasználó, aki tud adatokat módosítani, törölni
 
 ![1, ábra](https://i.ibb.co/SNmCTnK/elso-abra.png)
 
