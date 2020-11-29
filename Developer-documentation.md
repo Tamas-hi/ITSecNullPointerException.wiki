@@ -49,7 +49,7 @@ A webáruházat felhasználók és adminisztrátorok használják, velük kerül
 
 A szerepkörrel történő azonosítást a Spring Security segítségével oldottuk meg. A _SecurityConf.java_ fájlban található az implementáció. Itt oldottuk meg az egyes végpontok engedélyezését, és letiltását is. Az AuthenticationManagerBean-t használtuk az autentikáció megvalósításához.
 
-Ezen felül további biztonsági szempontokat is figyelembe vettünk: az e-mail cím minden felhasználónál egyedinek kell lennie, a jelszót hashelve tároljuk BCryptPassworEncoder segítségével, illetve adatbázisnál az alapértelmezett jelszót lecseréltük. Admin felhasználót a backend első indításakor készítünk. Az admin felhasználóval az _ADMIN@ADMIN.ADMIN_ email címmel, és a _123userPassword!200_ jelszóval van lehetőség belépni.
+Ezen felül további biztonsági szempontokat is figyelembe vettünk: az e-mail cím minden felhasználónál egyedinek kell lennie, a jelszót hashelve tároljuk BCryptPassworEncoder segítségével, illetve adatbázisnál az alapértelmezett jelszót lecseréltük. Admin felhasználót a backend első indításakor készítünk. Az admin felhasználóval az _admin@admin.hu_ email címmel, és a _123userPassword!200_ jelszóval van lehetőség belépni.
 
 # **Futási környezet leírása, telepítési útmutató**
 
