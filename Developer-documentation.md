@@ -86,5 +86,6 @@ A backend teszteléséhez a JUnit keretrendszert használtuk fel. Egységtesztek
 * **testGetPosts**: azt teszteli, hogy működik-e az összes caff posztot visszaadó függvény.
 * **testGetCaffById**: azt teszteli, hogy működik-e egy adott caff posztot az ID alapján visszaadó függvény.
 * **testDeletePost**: azt teszteli, hogy ha nem létező ID-jű caff posztot akarunk törölni, akkor a megfelelő kivételt kapjuk-e.
+* **testUploadPost**: azt teszteli, hogy a caff fájlt feltöltő függvény működik-e.
 * **testGetCaffByTitle**: azt teszteli, hogy működik-e egy adott caff posztot a cím alapján visszaadó függvény.
 * **testGetUsers**: azt teszteli, hogy működik-e az összes felhasználót visszaadó függvény.
