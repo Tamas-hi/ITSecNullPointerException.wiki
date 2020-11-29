@@ -78,3 +78,13 @@ Első lépésként a dll-t kell legenerálnunk a parser komponensből. Ehhez adj
 Az adatbázishoz a MySQL Command Line kliens segítségével férhetünk hozzá a legegyszerűbben.
 
 # Tesztelés megvalósítása
+A C++ parser komponensnél a memóriaszivárgást _valgrind _segítségével ellenőríztük. Először ugyan volt memóriaszivárgás, de javítva a forráskódon sikerült elérnünk, hogy a szoftver ne találjon felszabadítatlan memóriaterületet.
+![](https://i.ibb.co/0YpPhPK/128364523-215114380015703-3725837255724980322-n.png)
+![](https://i.ibb.co/d7MqmpM/128304993-1017980645387609-2052335187029400746-n.png)
+![](https://i.ibb.co/cJdzYMK/122765685-394497748269487-6438909583036081614-n.png)
+A backend teszteléséhez a JUnit keretrendszert használtuk fel. Egységteszteket írtunk, amelyek a legfontosabb funkciókat tesztelik:
+* **testGetPosts**: azt teszteli, hogy működik-e az összes caff posztot visszaadó függvény.
+* **testGetCaffById**: azt teszteli, hogy működik-e egy adott caff posztot az ID alapján visszaadó függvény.
+* **testDeletePost**: azt teszteli, hogy ha nem létező ID-jű caff posztot akarunk törölni, akkor a megfelelő kivételt kapjuk-e.
+* **testGetCaffByTitle**: azt teszteli, hogy működik-e egy adott caff posztot a cím alapján visszaadó függvény.
+* **testGetUsers**: azt teszteli, hogy működik-e az összes felhasználót visszaadó függvény.
