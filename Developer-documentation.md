@@ -47,6 +47,8 @@ A webáruházat felhasználók és adminisztrátorok használják, velük kerül
 
 **Megoldás**: A szoftverben minden műveletnél szerepkör alapú authentikációt, illetve authorizációt valósítottunk meg.
 
+A szerepkörrel történő azonosítást a Spring Security segítségével oldottuk meg. A _SecurityConf.java_ fájlban található az implementáció. Itt oldottuk meg az egyes végpontok engedélyezését, és letiltását is. Ezen felül további biztonsági szempontokat is figyelembe vettünk: az e-mail cím kulcs, a jelszót hashelve tároljuk és nem küldjük vissza a frontendnek, csak caff kiterjesztésű fájlt lehet feltölteni, adatbázisnál az alapértelmezett jelszót lecseréltük.
+
 # **Futási környezet leírása, telepítési útmutató**
 
 Ebben a fejezetben bemutatjuk a szoftverünk használatának alapvető lépéseit, illetve leírjuk a futási környezetet. Alfejezetekben mutatjuk be az egyes komponensekhez tartozó installációs lépéseket.
