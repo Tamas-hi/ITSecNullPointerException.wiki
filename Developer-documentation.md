@@ -1,8 +1,3 @@
-**Fejlesztői dokumentáció – NullPointerException**
-
-_BME-VIK, Számítógép-biztonság (VIHIMA06)_
-
-
 # **Specifikáció, alapvető követelmények meghatározása**
 
 Egy open source alkalmazást készítettünk a félév során. Egy olyan online áruházat készítettünk, amiben egyedi formátumú animált képeket lehet vásárolni. A szoftverünk támogatja a CAFF (CrySyS Animated File Format) formátumot. A rendszer tartalmaz egy http protokollon elérhető távoli szolgáltatást, valamint az ehhez tartozó webes klienst.
