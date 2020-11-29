@@ -13,13 +13,39 @@ Mivel a rendszernek kétféle felhasználója is van (felhasználó, admin), ez�
 
 A webáruházat felhasználók és adminisztrátorok használják, velük kerülhet interakcióba a rendszer. Mivel a tőlük érkező kéréseket, a viselkedésüket nem tudjuk kontrollálni, ezért a velük történő interakció bizalmi kérdéseket vet fel. A rendszer működtetéséhez szükség van a felhasználók és adminisztrátorok adatainak tárolására, valamint az egyes CAFF fájlokra. A tárolt adatok és fájlok között kapcsolatot is kell létesíteni: a felhasználókat összekötjük a feltöltött CAFF fájlokkal. A webáruház, mint szoftver, biztonsági követelményeit hat nagy kategóriába sorolhatjuk: CIA és AAA. Az egyes kategóriákhoz az alábbi követelményeket határozhatjuk meg.
 
-1. A felhasználók a személyes adataikat csak ők maguk, és az adminisztrátorok ismerhetik meg.  A felhasználók adatai adatbázisban vannak tárolva, azokhoz más semmilyen módon nem férhet hozzá.
-2. A felhasználók csak a saját személyes adataikat módosíthatják.  Más felhasználó adataihoz felhasználók nem férnek hozzá, szerep alapú hozzáférést valósítottunk meg a szoftverünkben.
-3. Csak az adminisztrátor módosíthat adatokat és törölhet CAFF fájlokat.  Adminisztrátor szerepkörrel engedélyeztük a felhasználók adataihoz való hozzáférést, illetve a CAFF fájlok törlését.
-4. A felhasználók folyamatosan tölthetnek fel és le, valamint kommentelhetnek a CAFF fájlokhoz.  A webáruház http protokollon elérhető szolgáltatásként folyamatosan működik.
-5. A felhasználók csak bejelentkezés után tölthetnek fel és le, illetve kereshetnek CAFF fájlokat.  A letöltés, illetve a feltöltés is ellenőrizzük, hogy be van-e jelentkezve a felhasználó.
-6. Az adminisztrátorok csak bejelentkezés után módosíthatnak adatokat, illetve törölhetnek adatokat, CAFF fájlokat.  A felhasználók adataihoz való hozzáférés, illetve törlés csak bejelentkezés után van engedélyezve.
-7. Mind a CAFF fájlok keresése, le- és feltöltése, módosítása, kommentek írása szerepkörhöz kötött tevékenység.  A szoftverben minden műveletnél szerepkör alapú authentikációt, illetve authorizációt valósítottunk meg.
+**Követelmény**: A felhasználók a személyes adataikat csak ők maguk, és az adminisztrátorok ismerhetik meg.
+
+**Megoldás**: A felhasználók adatai adatbázisban vannak tárolva, azokhoz más semmilyen módon nem férhet hozzá.
+
+
+**Követelmény**: A felhasználók csak a saját személyes adataikat módosíthatják. 
+
+**Megoldás**: Más felhasználó adataihoz felhasználók nem férnek hozzá, szerep alapú hozzáférést valósítottunk meg a szoftverünkben.
+
+
+**Követelmény**: Csak az adminisztrátor módosíthat adatokat és törölhet CAFF fájlokat.
+
+**Megoldás**: Adminisztrátor szerepkörrel engedélyeztük a felhasználók adataihoz való hozzáférést, illetve a CAFF fájlok törlését.
+
+
+**Követelmény**: A felhasználók folyamatosan tölthetnek fel és le, valamint kommentelhetnek a CAFF fájlokhoz.
+
+**Megoldás**: A webáruház http protokollon elérhető szolgáltatásként folyamatosan működik.
+
+
+**Követelmény**: A felhasználók csak bejelentkezés után tölthetnek fel és le, illetve kereshetnek CAFF fájlokat.
+
+**Megoldás**: A letöltés, illetve a feltöltés is ellenőrizzük, hogy be van-e jelentkezve a felhasználó.
+
+
+**Követelmény**: Az adminisztrátorok csak bejelentkezés után módosíthatnak adatokat, illetve törölhetnek adatokat, CAFF fájlokat.
+
+**Megoldás**: A felhasználók adataihoz való hozzáférés, illetve törlés csak bejelentkezés után van engedélyezve.
+
+
+**Követelmény**: Mind a CAFF fájlok keresése, le- és feltöltése, módosítása, kommentek írása szerepkörhöz kötött tevékenység.
+
+**Megoldás**: A szoftverben minden műveletnél szerepkör alapú authentikációt, illetve authorizációt valósítottunk meg.
 
 # **Futási környezet leírása, telepítési útmutató**
 
