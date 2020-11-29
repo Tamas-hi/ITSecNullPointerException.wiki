@@ -79,7 +79,7 @@ A parser elkészítéséhez és a backend futtatásához a következők telepít
 
 Első lépésként a dll-t kell legenerálnunk a parser komponensből. Ehhez adjuk ki a _make_ parancsot a _Parser\_cpp_ könyvtárban. A legenerált dll-t másoljuk be a Java telepítési könyvtárának _bin_ mappájába. Ezután a projekt backend gyökerében (_SzamBiztWebshop_) adjuk ki a mvn clean package parancsot, majd a generált JAR fájlt a target mappából futtassuk az alábbi paranccsal: _java -jar SzamBiztWebshop-0.0.1-SNAPSHOT.jar_
 
-Az adatbázishoz a MySQL Command Line kliens segítségével férhetünk hozzá a legegyszerűbben.
+Az adatbázishoz a MySQL Command Line kliens segítségével férhetünk hozzá a legegyszerűbben. Azért, hogy a nagyméretű CAFF fájlokat tudjuk tárolni, az adatbázis elindításakor a következő parancsot szükséges kiadni: _SET GLOBAL max_allowed_packet=1073741824;_
 
 # Tesztelés megvalósítása
 A C++ parser komponensnél a memóriaszivárgást _valgrind _segítségével ellenőríztük. Először ugyan volt memóriaszivárgás, de javítva a forráskódon sikerült elérnünk, hogy a szoftver ne találjon felszabadítatlan memóriaterületet.
