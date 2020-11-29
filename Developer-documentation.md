@@ -35,10 +35,10 @@ A webáruházat felhasználók és adminisztrátorok használják, velük kerül
 
 **Követelmény**: A felhasználók csak bejelentkezés után tölthetnek fel és le, illetve kereshetnek CAFF fájlokat.
 
-**Megoldás**: A letöltés, illetve a feltöltés is ellenőrizzük, hogy be van-e jelentkezve a felhasználó.
+**Megoldás**: A letöltésnél, illetve a feltöltésnél is ellenőrizzük, hogy be van-e jelentkezve a felhasználó.
 
 
-**Követelmény**: Az adminisztrátorok csak bejelentkezés után módosíthatnak adatokat, illetve törölhetnek adatokat, CAFF fájlokat.
+**Követelmény**: Az adminisztrátorok csak bejelentkezés után módosíthatnak , illetve törölhetnek adatokat, CAFF fájlokat.
 
 **Megoldás**: A felhasználók adataihoz való hozzáférés, illetve törlés csak bejelentkezés után van engedélyezve.
 
@@ -47,7 +47,9 @@ A webáruházat felhasználók és adminisztrátorok használják, velük kerül
 
 **Megoldás**: A szoftverben minden műveletnél szerepkör alapú authentikációt, illetve authorizációt valósítottunk meg.
 
-A szerepkörrel történő azonosítást a Spring Security segítségével oldottuk meg. A _SecurityConf.java_ fájlban található az implementáció. Itt oldottuk meg az egyes végpontok engedélyezését, és letiltását is. Az AuthenticationManagerBean-t használtuk az autentikáció megvalósításához. Ezen felül további biztonsági szempontokat is figyelembe vettünk: az e-mail cím kulcs, a jelszót hashelve tároljuk BCryptPassworEncoder segítségével, és nem küldjük vissza a frontendnek, illetve adatbázisnál az alapértelmezett jelszót lecseréltük.
+A szerepkörrel történő azonosítást a Spring Security segítségével oldottuk meg. A _SecurityConf.java_ fájlban található az implementáció. Itt oldottuk meg az egyes végpontok engedélyezését, és letiltását is. Az AuthenticationManagerBean-t használtuk az autentikáció megvalósításához.
+
+Ezen felül további biztonsági szempontokat is figyelembe vettünk: az e-mail cím minden felhasználónál egyedinek kell lennie, a jelszót hashelve tároljuk BCryptPassworEncoder segítségével, illetve adatbázisnál az alapértelmezett jelszót lecseréltük.
 
 # **Futási környezet leírása, telepítési útmutató**
 
