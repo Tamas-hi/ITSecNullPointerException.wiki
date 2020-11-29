@@ -1,6 +1,6 @@
 # **Specifikáció, alapvető követelmények meghatározása**
 
-Egy open source alkalmazást készítettünk a félév során. Egy olyan online áruházat implementáltunk, amiben egyedi formátumú animált képeket lehet vásárolni. A szoftverünk támogatja a CAFF (CrySyS Animated File Format) formátumú fájlok feldolgozását, illetve megjelenítésétaz oldalon. A rendszer tartalmaz egy http protokollon elérhető távoli szolgáltatást, valamint egy ehhez tartozó webes klienst.
+Egy open source alkalmazást készítettünk a félév során. Egy olyan online áruházat implementáltunk, amiben egyedi formátumú animált képeket lehet vásárolni. A szoftverünk támogatja a CAFF (CrySyS Animated File Format) formátumú fájlok feldolgozását, illetve megjelenítését az oldalon. A rendszer tartalmaz egy http protokollon elérhető távoli szolgáltatást, valamint egy ehhez tartozó webes klienst.
 
 Mivel a rendszernek kétféle felhasználója is van (felhasználó, admin), ezért sokféle felhasználási szcenárióra kellett felkészülnünk. Így a következő követelmények teljesülésére figyeltünk a fejlesztés során:
 
